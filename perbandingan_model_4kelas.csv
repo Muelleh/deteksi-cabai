@@ -1,0 +1,4 @@
+model,parameter,f1_macro_validasi,akurasi_uji,f1_macro_uji,f1_matang,f1_belum_matang,f1_busuk,f1_bukan_cabai
+SVM (RBF),C=10,0.933,0.967,0.9561,0.9825,0.9533,0.9372,0.9515
+Logistic Regression,C=0.1,0.9193,0.9569,0.9388,0.9813,0.9377,0.9116,0.9245
+Random Forest,max_depth=10,0.9033,0.9226,0.88,0.9615,0.8993,0.8466,0.8125

@@ -1,0 +1,9 @@
+streamlit
+numpy
+pandas
+pillow
+joblib
+opencv-python-headless
+onnxruntime
+# Wajib sama dengan versi di Colab (model/versi_library.txt). Model tidak bisa dimuat dengan versi lain.
+scikit-learn==1.6.1
